@@ -1,0 +1,25 @@
+
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build files
+**/dist/
+**/dev-dist/
+
+# Vercel
+**/.vercel/
+
+# Logs
+**/logs/
+*.log
+# Firebase service account credentials
+resqnet-backend/config/serviceAccountKey.json
+
+# OS files
+.DS_Store
+Thumbs.db
